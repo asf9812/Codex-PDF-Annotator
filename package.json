@@ -1,0 +1,15 @@
+{
+  "name": "pdf-studio-engineering-aistudio",
+  "version": "3.0.0-m3",
+  "private": true,
+  "description": "PDF Studio Engineering Review v3.0 AI Studio hosted PWA with secure server-side AI proxy and desktop PDF file handling",
+  "scripts": {
+    "dev": "node server.mjs",
+    "build": "echo 'Build complete'",
+    "lint": "node --check server.mjs && node --check www/assets/app.js && node --check www/service-worker.js",
+    "start": "node server.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
